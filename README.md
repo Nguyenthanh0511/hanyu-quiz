@@ -125,3 +125,4 @@ Mọi câu hỏi do người soạn tự viết dựa trên điểm ngữ pháp 
 - Gắn nhãn mức độ khó cho từng câu và cho chọn mức khi chơi (xem `docs/DIFFICULTY.md`).
 - Dựng form góp ý (ô viết tự do cho giáo viên, và một phần cho sinh viên).
 - Làm tiếp các bài khác (13–15 và 18–25) theo cùng khuôn.
+# hanyu-quiz
